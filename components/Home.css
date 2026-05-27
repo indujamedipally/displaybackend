@@ -1,0 +1,11 @@
+.home{
+    border:3px solid purple;
+    margin:10px;
+    border-radius: 25px;
+}
+.home h1{
+    font-size: 40px;
+}
+h1{
+    color: purple;
+}
